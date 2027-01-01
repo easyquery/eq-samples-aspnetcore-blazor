@@ -11,8 +11,8 @@ Part of [EasyQuery samples for ASP.NET Core + Blazor](../README.md).
 | Host | ASP.NET Core 10 |
 | UI | Blazor Server |
 | Language | C# |
-| EasyQuery | 7.5.0 — `Korzh.EasyQuery.SqLiteGate`, `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.EntityFrameworkCore.Relational`, `Korzh.EasyQuery.SqlServerGate` |
-| EasyData | 1.6.0 — `EasyData.Exporters.ClosedXML`, `EasyData.Exporters.PdfSharp` |
+| EasyQuery | 7.5.2 — `Korzh.EasyQuery.SqLiteGate`, `Korzh.EasyQuery.AspNetCore`, `Korzh.EasyQuery.DataExport`, `Korzh.EasyQuery.EntityFrameworkCore.Relational`, `Korzh.EasyQuery.SqlServerGate` |
+| EasyData | 1.7.2 — `EasyData.Exporters.ClosedXML`, `EasyData.Exporters.PdfSharp` |
 | Database | SQLite or SQL Server Express LocalDB |
 
 ## Prerequisites
